@@ -1,0 +1,12 @@
+{
+  "name": "deep-research",
+  "version": "1.0.0",
+  "description": "Automatic, fast, efficient deep research on any topic. Decomposes the question, fans out parallel search subagents, fetches and cross-checks sources, adversarially verifies key claims, and produces a cited report that shows every step taken.",
+  "author": {
+    "name": "ash-legora"
+  },
+  "repository": "https://github.com/ash-legora/dr-agent",
+  "homepage": "https://github.com/ash-legora/dr-agent",
+  "license": "MIT",
+  "keywords": ["research", "web-search", "citations", "verification", "subagents", "deep-research"]
+}

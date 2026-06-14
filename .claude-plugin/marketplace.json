@@ -1,0 +1,20 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "dr-agent",
+  "description": "Deep Research agent for Claude Code — fans out parallel web-search subagents, adversarially verifies claims, and synthesizes a fully-cited report with a complete trace of every step taken.",
+  "owner": {
+    "name": "ash-legora"
+  },
+  "plugins": [
+    {
+      "name": "deep-research",
+      "description": "Automatic, fast, efficient deep research on any topic. Decomposes the question, fans out parallel search subagents, fetches and cross-checks sources, adversarially verifies key claims, and produces a cited report that shows every step taken to reach the conclusion.",
+      "author": {
+        "name": "ash-legora"
+      },
+      "category": "research",
+      "source": "./plugins/deep-research",
+      "keywords": ["research", "web-search", "citations", "verification", "subagents"]
+    }
+  ]
+}
