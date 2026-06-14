@@ -1,5 +1,5 @@
 ---
-name: deep-research
+name: dr-agent
 description: This skill should be used when the user asks to "do deep research", "research this topic", "investigate X thoroughly", "find out everything about", "give me a researched report on", "fact-check this", or wants a multi-source, verified, cited answer to any question. It fans out parallel search subagents, cross-checks and adversarially verifies claims, and produces a cited report that shows every step taken to reach the conclusion.
 version: 1.0.0
 ---

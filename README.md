@@ -53,7 +53,7 @@ dr-agent/
 ├── .claude-plugin/marketplace.json     # makes the repo installable as a marketplace
 └── plugins/deep-research/
     ├── .claude-plugin/plugin.json
-    └── skills/deep-research/
+    └── skills/dr-agent/
         ├── SKILL.md                    # orchestration logic
         └── references/                 # search strategy, subagent contract, verification, report format
 ```
