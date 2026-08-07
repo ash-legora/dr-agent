@@ -58,6 +58,15 @@ dr-agent/
         └── references/                 # search strategy, subagent contract, verification, report format
 ```
 
+## Also in this repo: manager-inbox
+
+A second plugin, **manager-inbox**, periodically sweeps Slack, Gmail, GitHub
+(issues/PRs/reviews/mentions/comments), and Linear for anything a manager needs
+to respond to or acknowledge, tracks each item through to completion, and drafts
+**review-gated** replies in the user's own voice (via a configurable `voice-style`
+skill). It never sends without explicit approval and never adds an AI-generated
+banner. See [`docs/manager-agent.md`](docs/manager-agent.md).
+
 ## License
 
 MIT

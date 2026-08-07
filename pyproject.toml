@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "manager-inbox-agent"
+version = "0.1.0"
+description = "Sweep Slack/Gmail/GitHub/Linear for items a manager must act on, track them to completion, and draft review-gated replies in the user's own voice."
+readme = "docs/manager-agent.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+manager-agent = "manager_agent.cli:main"
+
+[tool.setuptools]
+packages = ["manager_agent", "manager_agent.adapters"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

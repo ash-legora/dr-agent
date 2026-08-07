@@ -1,0 +1,15 @@
+# Local tracking store (never commit tracked items or drafts)
+.manager_agent/
+
+# Filled-in configs may contain private voice samples / identity
+config/manager-agent.toml
+config/voice-profile.toml
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+.venv/
+build/
+dist/
