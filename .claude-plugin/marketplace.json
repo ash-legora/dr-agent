@@ -15,6 +15,16 @@
       "category": "research",
       "source": "./plugins/deep-research",
       "keywords": ["research", "web-search", "citations", "verification", "subagents"]
+    },
+    {
+      "name": "manager-inbox",
+      "description": "Periodically sweeps Slack, Gmail, GitHub (issues/PRs/reviews/mentions/comments), and Linear for anything a manager must respond to or acknowledge; deduplicates and tracks each item through to completion; and drafts review-gated replies in the user's own voice via the voice-style skill. Never auto-sends and never adds an AI-generated banner.",
+      "author": {
+        "name": "ash-legora"
+      },
+      "category": "productivity",
+      "source": "./plugins/manager-inbox",
+      "keywords": ["inbox", "triage", "slack", "gmail", "github", "linear", "review-gated", "voice", "manager"]
     }
   ]
 }

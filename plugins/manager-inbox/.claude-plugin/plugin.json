@@ -1,0 +1,12 @@
+{
+  "name": "manager-inbox",
+  "version": "0.1.0",
+  "description": "Periodically sweeps Slack, Gmail, GitHub (issues/PRs/reviews/mentions/comments), and Linear for anything a manager must respond to or acknowledge; tracks each item to completion; and drafts review-gated replies in the user's own voice. Never sends without explicit approval and never adds an AI-generated banner.",
+  "author": {
+    "name": "ash-legora"
+  },
+  "repository": "https://github.com/ash-legora/dr-agent",
+  "homepage": "https://github.com/ash-legora/dr-agent",
+  "license": "MIT",
+  "keywords": ["inbox", "triage", "slack", "gmail", "github", "linear", "review-gated", "voice", "manager"]
+}
