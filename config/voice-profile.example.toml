@@ -1,0 +1,29 @@
+# Voice profile for the manager inbox agent.
+#
+# Copy this file to config/voice-profile.toml and fill it in. Every drafted
+# reply is rewritten into this voice by the `voice-style` Claude skill. Nothing
+# here is a persona the agent invents — it is *your* voice, described by you.
+#
+# The more concrete you are (and the more real sample messages you paste), the
+# closer drafts will sound to you.
+
+[identity]
+name = ""            # e.g. "Alex Rivera"
+role = ""            # e.g. "Engineering Manager, Platform"
+pronouns = ""        # optional
+
+[style]
+tone = ""            # e.g. "warm, direct, lightly informal"
+formality = ""       # e.g. "casual with peers, more formal with execs"
+greetings = ""       # e.g. "Hey <name>," / "Hi team,"
+sign_off = ""        # e.g. "Thanks, Alex" — do NOT include any AI disclaimer
+sentence_length = "" # e.g. "short, punchy; avoid long paragraphs"
+quirks = ""          # dialect/idioms, e.g. "British spelling; uses 'cheers'"
+avoid = ""           # words/phrases you never use, e.g. "no corporate jargon"
+
+# Paste a handful of real messages you have written. These anchor the voice.
+[samples]
+messages = [
+  # "Hey Sam — nice work on the migration. One thing I'd tweak before we ship: ...",
+  # "Thanks for flagging this. I'll pick it up after standup and loop you in.",
+]

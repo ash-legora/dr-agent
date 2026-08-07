@@ -1,0 +1,21 @@
+# Manager inbox agent configuration.
+#
+# Copy to config/manager-agent.toml to override defaults. Every value shown is
+# the default, so an empty/absent file works out of the box.
+
+[store]
+# "sqlite" (default) or "json". Both are local, file-backed, and gitignored.
+# A PostgreSQL store can be added later behind the same TrackingStore interface.
+kind = "sqlite"
+path = ".manager_agent/tracking.db"
+
+[voice]
+profile_path = "config/voice-profile.toml"
+
+[review]
+# Optional: a default approver identity for `approve` when --approver is omitted.
+default_approver = ""
+
+# Enabled sources. Adapters with no credentials simply return nothing, so it is
+# safe to leave them all on.
+sources = ["slack", "gmail", "github", "linear"]
